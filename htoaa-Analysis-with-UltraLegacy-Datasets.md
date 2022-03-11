@@ -33,6 +33,7 @@ MC 2018: 106X_upgrade2018_realistic_v16_L1v1\
 
 
 # 2018 UL samples stored on lxplus
+## QCD
 QCD_HT1000to1500_TuneCP5_PSWeights_13TeV-madgraph-pythia8                                                                                    
 QCD_HT100to200_TuneCP5_PSWeights_13TeV-madgraph-pythia8                                                                                      
 QCD_HT1500to2000_BGenFilter_TuneCP5_13TeV-madgraph-pythia8                                                                                   
@@ -60,3 +61,24 @@ QCD_Pt-600To800_MuEnrichedPt5_TuneCP5_13TeV-pythia8
 QCD_Pt_600to800_TuneCP5_13TeV_pythia8                                                                                                        
 QCD_Pt-80To120_MuEnrichedPt5_TuneCP5_13TeV-pythia8                                                                                           
 QCD_Pt_80to170_bcToE_TuneCP5_13TeV_pythia8 
+
+## WJets
+WJetsToLNu_1J_TuneCP5_13TeV-amcatnloFXFX-pythia8                                                                                            
+WJetsToLNu_HT-100To200_TuneCP5_13TeV-madgraphMLM-pythia8                                                                                    
+WJetsToLNu_HT-200To400_TuneCP5_13TeV-madgraphMLM-pythia8                                                                                    
+WJetsToLNu_HT-2500ToInf_TuneCP5_13TeV-madgraphMLM-pythia8                                                                                   
+WJetsToLNu_HT-400To600_TuneCP5_13TeV-madgraphMLM-pythia8                                                                                    
+WJetsToLNu_HT-70To100_TuneCP5_13TeV-madgraphMLM-pythia8                                                                                     
+WJetsToLNu_Pt-600ToInf_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8                                                                      
+WJetsToLNu_TuneCP5_13TeV-amcatnloFXFX-pythia8                                                                                               
+WJetsToQQ_HT-200to400_TuneCP5_13TeV-madgraphMLM-pythia8                                                                                     
+WJetsToQQ_HT-400to600_TuneCP5_13TeV-madgraphMLM-pythia8                                                                                     
+WJetsToQQ_HT-600to800_TuneCP5_13TeV-madgraphMLM-pythia8 
+
+## ZJets
+ZJetsToNuNu_HT-100To200_TuneCP5_13TeV-madgraphMLM-pythia8                                                                                  
+ZJetsToNuNu_Zpt-100to200_BPSFilter_TuneCP5_13TeV-madgraphMLM-pythia8                                                                       
+ZJetsToNuNu_Zpt-200toInf_BPSFilter_TuneCP5_13TeV-madgraphMLM-pythia8                                                                       
+ZJetsToQQ_HT-200to400_TuneCP5_13TeV-madgraphMLM-pythia8                                                                                    
+ZJetsToQQ_HT-400to600_TuneCP5_13TeV-madgraphMLM-pythia8                                                                                    
+ZJetsToQQ_HT-600to800_TuneCP5_13TeV-madgraphMLM-pythia8  

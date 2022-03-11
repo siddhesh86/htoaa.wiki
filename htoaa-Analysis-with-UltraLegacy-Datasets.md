@@ -32,4 +32,31 @@ MC 2018: 106X_upgrade2018_realistic_v16_L1v1\
 [b-tag recommendations](https://twiki.cern.ch/twiki/bin/viewauth/CMS/BtagRecommendation)
 
 
-
+# 2018 UL samples stored on lxplus
+QCD_HT1000to1500_TuneCP5_PSWeights_13TeV-madgraph-pythia8                                                                                    
+QCD_HT100to200_TuneCP5_PSWeights_13TeV-madgraph-pythia8                                                                                      
+QCD_HT1500to2000_BGenFilter_TuneCP5_13TeV-madgraph-pythia8                                                                                   
+QCD_HT2000toInf_BGenFilter_TuneCP5_13TeV-madgraph-pythia8                                                                                    
+QCD_HT300to500_TuneCP5_PSWeights_13TeV-madgraph-pythia8                                                                                      
+QCD_HT500to700_BGenFilter_TuneCP5_13TeV-madgraph-pythia8                                                                                     
+QCD_HT700to1000_BGenFilter_TuneCP5_13TeV-madgraph-pythia8                                                                                    
+QCD_HT700to1000_TuneCP5_PSWeights_13TeV-madgraph-pythia8                                                                                     
+QCD_Pt-10to15_TuneCP5_Flat2018_13TeV_pythia8                                                                                                 
+QCD_Pt_120to170_TuneCP5_13TeV_pythia8                                                                                                        
+QCD_Pt_15to20_bcToE_TuneCP5_13TeV_pythia8                                                                                                    
+QCD_Pt-15To20_MuEnrichedPt5_TuneCP5_13TeV-pythia8                                                                                            
+QCD_Pt-20_MuEnrichedPt15_TuneCP5_13TeV-pythia8                                                                                               
+QCD_Pt_20to30_bcToE_TuneCP5_13TeV_pythia8                                                                                                    
+QCD_Pt-20to30_EMEnriched_TuneCP5_13TeV-pythia8                                                                                               
+QCD_Pt-20To30_MuEnrichedPt5_TuneCP5_13TeV-pythia8                                                                                            
+QCD_Pt_250toInf_bcToE_TuneCP5_13TeV_pythia8                                                                                                  
+QCD_Pt-300To470_MuEnrichedPt5_TuneCP5_13TeV-pythia8                                                                                          
+QCD_Pt_300to470_TuneCP5_13TeV_pythia8                                                                                                        
+QCD_Pt-30_MuEnrichedPt4_TuneCP5_13TeV_pythia8                                                                                                
+QCD_Pt-30To50_MuEnrichedPt5_TuneCP5_13TeV-pythia8                                                                                            
+QCD_Pt-470To600_MuEnrichedPt5_TuneCP5_13TeV-pythia8                                                                                          
+QCD_Pt-5to10_TuneCP5_Flat2018_13TeV_pythia8                                                                                                  
+QCD_Pt-600To800_MuEnrichedPt5_TuneCP5_13TeV-pythia8                                                                                          
+QCD_Pt_600to800_TuneCP5_13TeV_pythia8                                                                                                        
+QCD_Pt-80To120_MuEnrichedPt5_TuneCP5_13TeV-pythia8                                                                                           
+QCD_Pt_80to170_bcToE_TuneCP5_13TeV_pythia8 
